@@ -1,6 +1,6 @@
-Scenario: How to change a DMS folder number to the updated case reference in Uniform
+Scenario: **How to change a DMS folder number to match an amended case reference in Uniform**
 
-[Click Play at the bottom of the video file and click on the speaker icon for sound]
+[Click **Play** at the bottom of the video file and click on the **speaker icon for sound**]
 
 https://github.com/user-attachments/assets/2041c9cb-db65-4501-b822-f29a0f544b41
 
