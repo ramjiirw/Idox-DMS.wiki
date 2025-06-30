@@ -1,4 +1,4 @@
-Scenario: **How to change a DMS folder number to match an amended case reference in Uniform**
+Scenario: **How to manage the default document sensitivity in Idox DMS**
 
 [Click **Play** 
 ![image](https://github.com/user-attachments/assets/79dba531-13fa-4e19-905e-c1b77a62b7a5)
