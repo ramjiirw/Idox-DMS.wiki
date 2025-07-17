@@ -37,26 +37,25 @@
 
 ## TROUBLESHOOT: Missing Category for Document Retention  <br>
 
-If a category is missing when you click 'Configure'  <br>
+If a category you've granted permissions for does not appear when you click 'Configure', double-check that the role was assigned correctly <br>
 
-![image](https://github.com/user-attachments/assets/77b00488-5629-414c-b31c-b62cb091eb06)
+![Configure - missing categories 01](https://github.com/user-attachments/assets/464db3b6-61c4-48e6-ae96-0002f9a6e1a0)
 
+If the category still doesn’t appear, try the following steps [**Proceed carefully**]  <br>
 
-Try the following [Take great care here]  <br>
+![Application Builder 01](https://github.com/user-attachments/assets/d95c90e7-ec75-407d-bec5-03834b11ae66)
 
-![image](https://github.com/user-attachments/assets/ffc73022-4074-4f5e-a6b6-0a98230d9b47)
+![Application Builder 02](https://github.com/user-attachments/assets/669b6c2a-85e9-4794-8a73-f7fc1cb22a93)
 
-![image](https://github.com/user-attachments/assets/fb2945fd-9c9f-4485-aa9e-4865491d687d)
+![Application Builder 03](https://github.com/user-attachments/assets/9eaab1db-8461-4ede-95b6-46ea56a37d28)
 
-![image](https://github.com/user-attachments/assets/d3ef11a5-42d5-4663-882b-07e913199d19)
+![Application Builder 04](https://github.com/user-attachments/assets/9680b9e1-368a-4a64-a660-f0c64f361c30)
 
-![image](https://github.com/user-attachments/assets/2613a252-6094-4bc7-a907-3e42a3c0a488)
+![Application Builder 05](https://github.com/user-attachments/assets/d48c58a2-a46b-416d-a453-c0bdf39edd8a)
 
-![image](https://github.com/user-attachments/assets/949c35d3-5abb-49de-8137-0000be79de83)
+![Application Builder 06](https://github.com/user-attachments/assets/8320945f-8775-44af-9663-d21651a28407)
 
-![image](https://github.com/user-attachments/assets/c7f9479b-9b91-439c-bc38-6de35f7b19f4)
-
-
+Try again to see if the category is now visible when you click **'Configure'** <br>
 
 
 <br><br>
@@ -64,11 +63,9 @@ Try the following [Take great care here]  <br>
 ## Idox DMS Document Retention Module DRM 0.5 Day Course Profile
 <br><br>
 
-![image](https://github.com/user-attachments/assets/2536af72-a4f8-4f5c-b997-ecf03c421551)
+![Course Profile 01](https://github.com/user-attachments/assets/37f68050-8b4b-455a-9e48-c336cfb3cb72)
 
-![image](https://github.com/user-attachments/assets/5c3bd2c4-a5d7-4ee4-8a13-650a98559f0d)
-
-![image](https://github.com/user-attachments/assets/b5e4f5ca-bfca-40fa-9b3b-094efbef49cc)
+![Course Profile 02](https://github.com/user-attachments/assets/3cb56b7c-31b1-4d1d-b3dc-e101426ad5e7)
 
 <br><br>
 
