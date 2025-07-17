@@ -6,37 +6,34 @@
 
 * Complete the following requirements including any on the course profile <br>
 
-### 1. Apply DRM license
+### 1. Ensure you have a DRM license
 
-![image](https://github.com/ramjiirw/Idox-DMS-Document-Retention/assets/160412030/f4862a70-975c-4e12-8045-628d92d8ef58)
+![Apply DRM Licence 01](https://github.com/user-attachments/assets/fa137b49-4cd6-4f9a-9cdd-d2a4781dfe62)
 
-![image](https://github.com/ramjiirw/Idox-DMS-Document-Retention/assets/160412030/77af28da-ce2b-4181-bc76-0643cf0c958c)
-
-![image](https://github.com/ramjiirw/Idox-DMS-Document-Retention/assets/160412030/72508515-c729-4334-bd27-45588da60c80)
+![Apply DRM Licence 02](https://github.com/user-attachments/assets/4e291657-3122-41dd-9660-b517cd4d9526)
 
 ### 2. Enable DRM in Idox DMS
 
 * Navigate to System Parameters
 
-![image](https://github.com/ramjiirw/Idox-DMS-Document-Retention/assets/160412030/01224df8-8827-4fa7-a9ef-90e3dc063bfc)
+![Navigate to System Parameters 01](https://github.com/user-attachments/assets/ebc7b091-ff47-4ec1-b44b-cc47fdbe9e5e)
 
 * Select DRM
 
-![image](https://github.com/ramjiirw/Idox-DMS-Document-Retention/assets/160412030/5a2562f7-2240-4a66-89dd-0bf4acb5ce19)
+![Select DRM 01](https://github.com/user-attachments/assets/4218c0d2-33c4-4349-b9b2-5accf0b6ac80)
+
 
 ### 3. Role Permissions
 
-* Add the following permissions to a role [e.g. Planning, Building Control, Licensing etc.]
+* Assign the following permissions to a role for each DMS category where retention management is required [e.g. Planning, Building Control, Licensing etc.]
 
-![image](https://github.com/user-attachments/assets/407ecf40-76d6-43cc-8c72-5b8b2eb8a8a0)
-
-![image](https://github.com/user-attachments/assets/c202bae9-e1a7-4c8c-aac8-f814e1d5c6b5)
+![Role Permissions 01](https://github.com/user-attachments/assets/0f5ac6b9-7525-4af7-add3-afdfde341ec3)
 
 * Once a user logs in if the above has been carried out, the user will see the Retention options
 
-![image](https://github.com/user-attachments/assets/929467d5-705d-4376-ae4b-403695ea7bd2)
+![Role Permissions 02](https://github.com/user-attachments/assets/3b46bf42-7bbe-48ad-aef2-a67f640ea2c1)
 
-* **After the above is complete, ensure all attendees check to see that they can log in to DMS Test and that they can see the Retention options**
+* **After completing the steps above, ask all attendees to confirm they can log in to DMS Test and see the Retention options**
 
 ## TROUBLESHOOT: Missing Category for Document Retention  <br>
 
