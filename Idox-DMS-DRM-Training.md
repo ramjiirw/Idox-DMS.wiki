@@ -75,7 +75,8 @@ Try the following [Take great care here]  <br>
 
 <br><br>
 
-## Idox DMS Course Profile Download
+## Idox DMS DRM Course Profile Download
 
-[Uniform Data Management Tool Profile v2 irw.pdf](https://github.com/user-attachments/files/17617907/Uniform.Data.Management.Tool.Profile.v2.irw.pdf)
+[DMS Document Retention Module 0.5 day Course Profile 2020.pdf](https://github.com/user-attachments/files/21301877/DMS.Document.Retention.Module.0.5.day.Course.Profile.2020.pdf)
+
 
