@@ -79,4 +79,9 @@ Try the following [Take great care here]  <br>
 
 [DMS Document Retention Module 0.5 day Course Profile 2020.pdf](https://github.com/user-attachments/files/21301877/DMS.Document.Retention.Module.0.5.day.Course.Profile.2020.pdf)
 
+test image from stored
+![Departmental Security ramjiirw_Idox-DMS Wiki](https://github.com/user-attachments/assets/0eb8dba9-905d-4315-b4e4-59af330e5572)
+
+
+
 
