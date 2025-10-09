@@ -25,7 +25,7 @@
 
 ### 3. Role Permissions
 
-* Assign the following permissions to a role for each DMS category where retention management is required [e.g. Planning, Building Control, Licensing etc.]
+* Assign the following permissions to a role for each DMS category where retention management is required [e.g. Planning, Building Control, Licensing etc.] and assign all attendees the role that has the retention options selected.
 
 ![Role Permissions 01](https://github.com/user-attachments/assets/0f5ac6b9-7525-4af7-add3-afdfde341ec3)
 
