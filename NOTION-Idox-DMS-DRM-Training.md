@@ -1,4 +1,4 @@
-## NOTION DRM Course Requirements
+## DRM Course Requirements
 
 * Each attendee will need access and a log in, to Idox DMS Test <br>
 
